@@ -313,7 +313,7 @@ class OCREngine:
 
         # 7. Chat template
         ret = self.rknn_llm.set_chat_template(
-            system_prompt=" ",
+            system_prompt = "\x00",
             prompt_prefix="<|begin_of_sentence|>User: ",
             prompt_postfix="\nAssistant: ",
         )

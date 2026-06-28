@@ -476,7 +476,7 @@ def main():
     print("  All runtimes initialized")
 
     # ── 5. Set chat template ───────────────────────────────────────────────
-    system_prompt = " "
+    system_prompt = "\x00"
     prompt_prefix = "<|begin_of_sentence|>User: "
     prompt_postfix = "\nAssistant: "
     ret = rknn_llm.set_chat_template(system_prompt, prompt_prefix, prompt_postfix)
